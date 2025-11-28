@@ -1,0 +1,14 @@
+/Users/ethelkoit/RiderProjects/ConsoleApp1/Week1FirstApp/bin/Debug/net9.0/Week1FirstApp
+/Users/ethelkoit/RiderProjects/ConsoleApp1/Week1FirstApp/bin/Debug/net9.0/Week1FirstApp.deps.json
+/Users/ethelkoit/RiderProjects/ConsoleApp1/Week1FirstApp/bin/Debug/net9.0/Week1FirstApp.runtimeconfig.json
+/Users/ethelkoit/RiderProjects/ConsoleApp1/Week1FirstApp/bin/Debug/net9.0/Week1FirstApp.dll
+/Users/ethelkoit/RiderProjects/ConsoleApp1/Week1FirstApp/bin/Debug/net9.0/Week1FirstApp.pdb
+/Users/ethelkoit/RiderProjects/ConsoleApp1/Week1FirstApp/obj/Debug/net9.0/Week1FirstApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ethelkoit/RiderProjects/ConsoleApp1/Week1FirstApp/obj/Debug/net9.0/Week1FirstApp.AssemblyInfoInputs.cache
+/Users/ethelkoit/RiderProjects/ConsoleApp1/Week1FirstApp/obj/Debug/net9.0/Week1FirstApp.AssemblyInfo.cs
+/Users/ethelkoit/RiderProjects/ConsoleApp1/Week1FirstApp/obj/Debug/net9.0/Week1FirstApp.csproj.CoreCompileInputs.cache
+/Users/ethelkoit/RiderProjects/ConsoleApp1/Week1FirstApp/obj/Debug/net9.0/Week1FirstApp.dll
+/Users/ethelkoit/RiderProjects/ConsoleApp1/Week1FirstApp/obj/Debug/net9.0/refint/Week1FirstApp.dll
+/Users/ethelkoit/RiderProjects/ConsoleApp1/Week1FirstApp/obj/Debug/net9.0/Week1FirstApp.pdb
+/Users/ethelkoit/RiderProjects/ConsoleApp1/Week1FirstApp/obj/Debug/net9.0/Week1FirstApp.genruntimeconfig.cache
+/Users/ethelkoit/RiderProjects/ConsoleApp1/Week1FirstApp/obj/Debug/net9.0/ref/Week1FirstApp.dll
